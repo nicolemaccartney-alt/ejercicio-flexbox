@@ -17,11 +17,18 @@ body {
         padding: 20px;
         /*relleno interior*/
         border-bottom: 2px solid #38bdf8;
+        display: flex;
+        justify-content: space-between;
 
         h1 {
             span {
                 color: #38bdf8;
             }
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            gap: 20px;
         }
     }
 
