@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #12151e;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #e2e8f0;
+
+    header {
+        /*Propiedades del header*/
+        padding: 20px;
+        /*relleno interior*/
+        border-bottom: 2px solid #38bdf8;
+
+        h1 {
+            span {
+                color: #38bdf8;
+            }
+        }
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+        /*centra horizontalmente el contenido del main*/
+        align-items: center;
+        /*centra verticalmente el contenido del main*/
+        height: 700px;
+
+        /*altura del main*/
+        .container {
+            background-color: #1e293b;
+            /*color de fondo del contenedor*/
+            border-radius: 15px;
+            /*bordes redondeados del contenedor*/
+            border: 2px solid #334155;
+            /*borde del contenedor*/
+            display: flex;
+            /*establece el contenedor como un contenedor flex*/
+            flex-direction: column;
+            /*establece la dirección de los elementos hijos en columna*/
+            align-items: center;
+            /*centra los elementos hijos horizontalmente*/
+            gap: 20px;
+            /*espacio entre los elementos hijos*/
+            width: 40%;
+            /*Ancho del contenedor*/
+            padding: 20px;
+
+            /*relleno interior*/
+            h2 {
+                text-align: center;
+                /*centra el texto del h2*/
+                font-size: 40px;
+                /*tamaño de fuente del h2*/
+            }
+
+            .formulario {
+                padding: 20px;
+                /*relleno interior del formulario*/
+                width: 100%;
+                /*ancho del formulario*/
+                display: flex;
+                /*establece el formulario como un contenedor flex*/
+                gap: 20px;
+
+                /*espacio entre los elementos hijos del formulario*/
+                input {
+                    width: 70%;
+                    /*ancho del input*/
+                    padding: 8px 16px;
+                    /*relleno interior del input*/
+                }
+
+                button {
+                    width: 30%;
+                    /*ancho del boton*/
+                }
+
+                p {
+                    padding: 0 08px;
+                    /*relleno interior del parrafo*/
+                }
+
+            }
+        }
+    }
+
+    footer {
+        background-color: #1e293b;
+        padding: 1px;
+        text-align: center;
+        color: #e2e8f0;
+    }
+
+}
